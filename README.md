@@ -3,7 +3,7 @@
 
 <p align="center">
   <!-- <a href="PYPI_LINK"><img src="https://img.shields.io/pypi/v/PYPI_NAME?logo=pypi&amp;logoColor=white" alt="PyPI"></a> -->
-  <a href="https://github.com/BeneschGroup/TandemMP/blob/main/pyproject.toml"><img src="https://img.shields.io/badge/python->=3.10-blue?logo=python&amp;logoColor=white" alt="Python 3.10"></a>
+  <a href="https://github.com/BeneschGroup/TandemMP/blob/main/pyproject.toml"><img src="https://img.shields.io/badge/python->=3.10-blue?logo=python&amp;logoColor=white" alt="Python >=3.10"></a>
   <a href="https://github.com/BeneschGroup/TandemMP/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT License"></a>
 </p>
 
@@ -17,6 +17,7 @@
 
 <p align="center">
   <picture>
+  	<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BeneschGroup/TandemMP/main/assets/schematic_dark_bg.png">
     <img src="https://raw.githubusercontent.com/BeneschGroup/TandemMP/main/assets/schematic.png" width="980" alt="TandemMP schematic">
   </picture>
 </p>
