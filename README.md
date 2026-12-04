@@ -3,8 +3,9 @@
 
 <p align="center">
   <!-- <a href="PYPI_LINK"><img src="https://img.shields.io/pypi/v/PYPI_NAME?logo=pypi&amp;logoColor=white" alt="PyPI"></a> -->
-  <a href="https://github.com/BeneschGroup/TandemMP/blob/main/pyproject.toml"><img src="https://img.shields.io/badge/python->=3.10-blue?logo=python&amp;logoColor=white" alt="Python >=3.10"></a>
-  <a href="https://github.com/BeneschGroup/TandemMP/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT License"></a>
+  <a href="https://github.com/BeneschGroup/TandemMP/blob/main/pyproject.toml"><img src="https://img.shields.io/badge/python->=3.10-green?logo=python&amp;logoColor=white" alt="Python >=3.10"></a>
+  <a href="https://github.com/BeneschGroup/TandemMP/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-important" alt="MIT License"></a>
+  <a href="https://doi.org/10.5281/zenodo.24833692"><img src="https://zenodo.org/badge/github/1326748258.svg" alt="DOI"></a>
 </p>
 
 <p align="center">
