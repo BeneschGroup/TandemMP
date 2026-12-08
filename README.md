@@ -25,12 +25,16 @@
 
 ## Installation
 
+**From a release wheel** (Windows, Linux; Python >= 3.10):
 ```bash
-pip install -e /path_to_repo/.
+pip install <wheel>
 ```
 
-**From a release wheel** (Windows, Linux; Python >= 3.10):
-`pip install <wheel>` 
+**Editable installation** (Windows, Linux; Python >= 3.10):
+```bash
+pip install -e <repo>
+```
+*C++ build tools/Rust compiler may be required depending on your system configuration.*
 
 ## Requirements
 `numpy`, `scipy`, `matplotlib`, `scikit-learn`, `tqdm`, `opencv-python`, `h5py`, `tensorflow`.
